@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Abdul 👋</h1>
 
 <p align="center">
-  <a href="https://ark310.github.io">
+  <a href="https://portfolio.khatris.ca">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&center=true&vCenter=true&width=760&lines=IT+Support+%26+Systems+Professional;Automation+Builder+(Python+%C2%B7+Playwright+%C2%B7+Power+Automate);Building+with+AI+(Claude+Code+%C2%B7+RAG+%C2%B7+Local+LLMs);Apple+Certified+Support+Technician+%C2%B7+AZ-900+%C2%B7+PL-900" alt="IT Support & Systems · Automation Builder · Building with AI · Apple Certified Support Technician">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://ark310.github.io"><img src="https://img.shields.io/badge/🌐_Interactive_Site-Explore-111111?style=for-the-badge" alt="🌐 Interactive Site-Explore"></a>
+  <a href="https://portfolio.khatris.ca"><img src="https://img.shields.io/badge/🌐_Interactive_Site-Explore-111111?style=for-the-badge" alt="🌐 Interactive Site-Explore"></a>
   <a href="https://github.com/Ark310/portfolio"><img src="https://img.shields.io/badge/📂_Portfolio-40_Projects-2ea44f?style=for-the-badge" alt="📂 Portfolio-40 Projects"></a>
   <a href="https://github.com/Ark310/experience"><img src="https://img.shields.io/badge/💼_Experience-Work_History-6f42c1?style=for-the-badge" alt="💼 Experience-Work History"></a>
   <a href="https://github.com/Ark310/portfolio/tree/main/certifications"><img src="https://img.shields.io/badge/📜_Certifications-44-blue?style=for-the-badge" alt="📜 Certifications-44"></a>
@@ -187,6 +187,6 @@ timeline
 
 <p align="center">
   <em>Always learning. Always shipping.</em> ✨<br>
-  💡 <em>Tip: open the <a href="https://ark310.github.io">site</a> and press <kbd>~</kbd>.</em><br>
+  💡 <em>Tip: open the <a href="https://portfolio.khatris.ca">site</a> and press <kbd>~</kbd>.</em><br>
   📫 <a href="mailto:abdulraqeebkhatri310@gmail.com">abdulraqeebkhatri310@gmail.com</a>
 </p>
